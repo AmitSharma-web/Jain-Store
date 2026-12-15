@@ -1,0 +1,107 @@
+/* ============================================================
+   MERI BULBUL — DESIGN TOKENS
+   Change the colours here and the whole store re-skins.
+   Light mode lives in :root, dark mode in [data-theme="dark"].
+   ============================================================ */
+
+:root {
+  color-scheme: light;
+
+  /* ---- Surfaces & ink (soft warm stone — low glare) ---- */
+  --c-bg: #eae3d5;
+  --c-bg-soft: #e0d7c6;
+  --c-surface: #efe9dd;
+  --c-surface-2: #e4dbc9;
+  --c-ink: #24201a;
+  --c-ink-soft: #4b443a;
+  --c-muted: #786d5e;
+  --c-line: rgba(36, 32, 26, 0.13);
+  --c-line-strong: rgba(36, 32, 26, 0.25);
+
+  /* ---- Brand metals & accents ---- */
+  --c-gold: #a68247;
+  --c-gold-deep: #82612e;
+  --c-gold-soft: #d5be96;
+  --c-gold-on-dark: #d2b178;
+  --c-gold-contrast: #171410;
+  --c-emerald: #123b32;
+  --c-emerald-2: #1c5346;
+  --c-wine: #5c1f2b;
+  --c-blush: #c98b7a;
+
+  /* ---- Dark surfaces used by hero, contact & footer ---- */
+  --c-dark: #0b1f1a;
+  --c-dark-2: #071411;
+  --c-hero: #0b1f1a;
+  --c-on-dark: #f3ebdd;
+  --c-on-dark-muted: rgba(243, 235, 221, 0.64);
+
+  /* ---- Sidebar (admin) ---- */
+  --c-sidebar-bg: #0b1c18;
+  --c-sidebar-ink: #e9e1d2;
+
+  /* ---- Status ---- */
+  --c-success: #2f6b4f;
+  --c-danger: #9b3a3a;
+  --c-warn: #9a7634;
+  --c-whatsapp: #1f7a5c;
+
+  /* ---- Type ---- */
+  --font-display: "Cormorant Garamond", "Times New Roman", Georgia, serif;
+  --font-body: "Jost", "Segoe UI", system-ui, -apple-system, sans-serif;
+
+  /* ---- Layout ---- */
+  --container: clamp(1140px, 88vw, 1520px);
+  --gutter: clamp(16px, 4.5vw, 64px);
+  --section-y: clamp(64px, 9vw, 136px);
+  --nav-h: 78px;
+
+  /* ---- Shape & motion ---- */
+  --radius: 10px;
+  --radius-lg: 16px;
+  --shadow-sm: 0 10px 30px rgba(27, 26, 23, 0.06);
+  --shadow-md: 0 24px 60px rgba(27, 26, 23, 0.14);
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --c-bg: #141310;
+  --c-bg-soft: #1b1915;
+  --c-surface: #211e19;
+  --c-surface-2: #29251f;
+  --c-ink: #e5dccb;
+  --c-ink-soft: #c2b7a4;
+  --c-muted: #8e8371;
+  --c-line: rgba(229, 220, 203, 0.12);
+  --c-line-strong: rgba(229, 220, 203, 0.25);
+
+  --c-gold: #cba76d;
+  --c-gold-deep: #d9b984;
+  --c-gold-soft: #856b43;
+  --c-gold-on-dark: #d2b178;
+  --c-gold-contrast: #161410;
+  --c-emerald: #17443a;
+  --c-emerald-2: #1e5a4b;
+  --c-wine: #6d2634;
+  --c-blush: #c99282;
+
+  --c-dark: #0a1411;
+  --c-dark-2: #070f0d;
+  --c-hero: #0b1915;
+  --c-on-dark: #e5dccb;
+  --c-on-dark-muted: rgba(229, 220, 203, 0.62);
+
+  --c-sidebar-bg: #0a1714;
+  --c-sidebar-ink: #ece4d5;
+
+  --c-success: #7fbf9a;
+  --c-danger: #d98080;
+  --c-warn: #d9b46a;
+  --c-whatsapp: #2a8f6b;
+
+  --shadow-sm: 0 10px 30px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 24px 60px rgba(0, 0, 0, 0.5);
+}
